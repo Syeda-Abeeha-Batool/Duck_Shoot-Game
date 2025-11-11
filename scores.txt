@@ -1,0 +1,13 @@
+
+ali:10
+abeeha:20
+ahmad:4
+ali:24
+ali:16
+ali:30
+ali:4
+hamza:4
+abdullah:4
+ali:30
+ali:30
+abeeha:24
